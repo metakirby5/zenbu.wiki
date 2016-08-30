@@ -7,3 +7,5 @@
   # Legal
   foo: "{{ bar }}"
   ```
+
+- The filter operator `|` has extremely high precedence (like a bitwise or), so take that into account when designing expressions. For example, `{{ (a|float) / 2 + (b|float) / 2 | int }}` won't do as you expect. You can write this as `{{ ((a|float) / 2 + (b|float) / 2) | int }}`, but it's better to let operator precedence do its job and write `{{ (a|float / 2 + b|float / 2)|int }}`. I like to leave out the spaces between filter operands to remind myself of its high precedence.
