@@ -23,9 +23,9 @@ are a few notable exceptions:
 - Control flow syntax has changed, so you will need to update accordingly.
   Below is an example:
 
-  ```yaml
+  ```
   # With the existing line...
-  URxvt.boldFont:  {{ #term_fonts }}xft:{{ . }}{{ #use_bold }}:bold{{ /use_bold }}:pixelsize={{ pixelsize }}:antialias=true:hinting=true,{{ /term_fonts }}
+  URxvt.boldFont: {{ #term_fonts }}xft:{{ . }}{{ #use_bold }}:bold{{ /use_bold }}:pixelsize={{ pixelsize }}:antialias=true:hinting=true,{{ /term_fonts }}
   # Change it to...
   URxvt.boldfont: {% for f in term_fonts -%}
     xft:{{ f }}{{
