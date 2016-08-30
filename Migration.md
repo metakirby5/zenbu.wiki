@@ -7,7 +7,7 @@ are a few notable exceptions:
   that any variables using ``{` ... `}`` will have to be replaced by an
   equivalent expression. Below is an example:
 
-  ```
+  ```yaml
   # With the existing variable...
   n_primary_nohash: "{` {{ colors }}[{{ colors }}['primary']]['normal'].lstrip('#') `}"
   # Replace it with...
@@ -23,7 +23,7 @@ are a few notable exceptions:
 - Control flow syntax has changed, so you will need to update accordingly.
   Below is an example:
 
-  ```
+  ```yaml
   # With the existing line...
   URxvt.boldFont:  {{ #term_fonts }}xft:{{ . }}{{ #use_bold }}:bold{{ /use_bold }}:pixelsize={{ pixelsize }}:antialias=true:hinting=true,{{ /term_fonts }}
   # Change it to...
