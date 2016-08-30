@@ -1,7 +1,8 @@
 # Welcome to the sanpai wiki!
 
-- If you're coming from whiskers, check [[Migration|Migration]].
-- If you're running into odd issues, check [[Common Gotchas|Common-Gotchas]].
+- It's good to read the [[Conventions]] before starting to write any variable files.
+- If you're coming from whiskers, check [[Migration]].
+- If you're running into odd issues, check [[Common gotchas]].
 
 ## Sanpai elaborated (courtesy of [fullsalvo](https://github.com/fullsalvo))
 
