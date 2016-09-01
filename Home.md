@@ -1,23 +1,23 @@
-# Welcome to the sanpai wiki!
+# Welcome to the zenbu wiki!
 
 - It's good to read the [[Conventions]] before starting to write any variable files.
 - If you're coming from whiskers, check [[Migration]].
 - If you're running into odd issues, check [[Common gotchas]].
 
-## Sanpai elaborated (courtesy of [fullsalvo](https://github.com/fullsalvo))
+## Zenbu elaborated (courtesy of [fullsalvo](https://github.com/fullsalvo))
 
-`sanpai` is a file templater written in python. It uses Jinja2 and YAML as
+`zenbu` is a file templater written in python. It uses Jinja2 and YAML as
 the base for file templating. This means that when you run it, it'll use
 variables you've assigned to fill in fields in other files you've created
-templates for. To be exact, sanpai uses the folder
-`$HOME/.config/sanpai/templates/` as a clone of your `$HOME` directory.
+templates for. To be exact, zenbu uses the folder
+`$HOME/.config/zenbu/templates/` as a clone of your `$HOME` directory.
 Files within this folder are rewritten, filling in fields of the form `{{
 variable_name }}` with what `variable_name` has been defined as within yaml
 files. This gives you the power to rewrite configuration files on-the-fly then
 reload your programs to update apperances almost instantly (or at least that's
-how I use sanpai). The standard yaml file referenced is
-`$HOME/.config/sanpai/defaults.yaml`. Variations you make should be stored
-in `$HOME/.config/sanpai/variable_sets/` (which also allows you to nest
+how I use zenbu). The standard yaml file referenced is
+`$HOME/.config/zenbu/defaults.yaml`. Variations you make should be stored
+in `$HOME/.config/zenbu/variable_sets/` (which also allows you to nest
 folders for better organization).
 
 Let's have an example. Say you want to change your files to a theme in a file
@@ -58,7 +58,7 @@ colors:
     bold:         "#F1F2E0"
 ```
 
-This is the typical structure for colors used in sanpai. Accessing nested elements can be a hassle, but this is something typically handled from within the `defaults.yaml` file with a section for convenience, like
+This is the typical structure for colors used in zenbu. Accessing nested elements can be a hassle, but this is something typically handled from within the `defaults.yaml` file with a section for convenience, like
 
 ```yaml
 bgc:        "{{ colors.background }}"
@@ -130,7 +130,7 @@ Anyway, if `.Xresources` looks something like
 *.color15:      {{ b_white }}
 ```
 
-Then the ultimately rewritten file from a call of `sanpai bright` (sanpai will load from `defaults.yaml` unless other yamls are called as arguments by their basename) would be in `$HOME/.Xresources` as
+Then the ultimately rewritten file from a call of `zenbu bright` (zenbu will load from `defaults.yaml` unless other yamls are called as arguments by their basename) would be in `$HOME/.Xresources` as
 
 ```
 ! Colors
@@ -172,6 +172,6 @@ Then the ultimately rewritten file from a call of `sanpai bright` (sanpai will l
 *.color15:      #F1F2E0
 ```
 
-This process only rewrites the file, however. If you want functionality with reloading like metakirby5 and fullsalvo have, you need to use scripting, like a script in [wz-utils](https://github.com/fullsalvo/wz-utils), `rhisk`. This was designed for `whizkers`, so you'll need to substitute with `sanpai` as necessary.
+This process only rewrites the file, however. If you want functionality with reloading like metakirby5 and fullsalvo have, you need to use scripting, like a script in [wz-utils](https://github.com/fullsalvo/wz-utils), `rhisk`. This was designed for `whizkers`, so you'll need to substitute with `zenbu` as necessary.
 
-This example is only the tip of the iceberg of what sanpai can be used for. If you want to understand all its power, start messing around with it yourself! Have fun!
+This example is only the tip of the iceberg of what zenbu can be used for. If you want to understand all its power, start messing around with it yourself! Have fun!
