@@ -36,14 +36,14 @@ are a few notable exceptions:
 
 I've found this procedure to be the best way to migrate:
 
-1. Copy ``~/.config/whizkers`` to ``~/.config/sanpai``.
+1. Copy `~/.config/whizkers` to `~/.config/zenbu`.
 2. Replace all variables which use eval syntax with the equivalent expression.
    I used the following sed commands in Vim (your mileage may vary):
-   - ``s/{{ \([^}]*\) }}/\1/g``
-   - ``s/{` \([^`]*\) `}/{{ \1 }}/g``
-   - ``s/\['\([^']*\)']/.\1/g``
-   - ``s/\["\([^"]*\)"]/.\1/g``
-   - ``s/#\([^ ]*\) \([^\/]*\) \/\1/{{ "\2" if \1 else "" }}``
-3. Run sanpai. There will likely be errors due to control flow syntax changes.
+   - `s/{{ \([^}]*\) }}/\1/g`
+   - `s/{` \([^`]*\) `}/{{ \1 }}/g`
+   - `s/\['\([^']*\)']/.\1/g`
+   - `s/\["\([^"]*\)"]/.\1/g`
+   - `s/#\([^ ]*\) \([^\/]*\) \/\1/{{ "\2" if \1 else "" }}`
+3. Run `zenbu`. There will likely be errors due to control flow syntax changes.
 4. Fix any control flow syntax errors.
 5. Repeat from step 3 until there are no errors.
