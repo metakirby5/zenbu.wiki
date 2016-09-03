@@ -1,6 +1,7 @@
 ## Color schemes
 
 ```yaml
+# color_scheme.yaml
 colors:
   name:         (string) title
   primary:      (string) ANSI color name
@@ -32,7 +33,8 @@ colors:
     normal:     (string) hex color
     bold:       (string) hex color
 
-# Accessor shorthand; goes in defaults.yaml, but not color_theme.yaml
+# default.yaml
+# Accessor shorthand
 bgc:        "{{ colors.background }}"
 fgc:        "{{ colors.foreground }}"
 
