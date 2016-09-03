@@ -32,7 +32,7 @@ colors:
     normal:     (string) hex color
     bold:       (string) hex color
 
-# Accessor shorthand
+# Accessor shorthand; goes in defaults.yaml, but not color_theme.yaml
 bgc:        "{{ colors.background }}"
 fgc:        "{{ colors.foreground }}"
 
