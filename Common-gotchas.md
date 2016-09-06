@@ -26,4 +26,4 @@ font:  &font "foo"
 samefont:  *font
 ```
 
-If you use another yaml in which `font` has a different value, the `samefont` variable will still fall back to `foo`, rather than whatever `font` is defined as in your theme. The simplest workaround for this would be to use the "{{ }}" templating syntax to set `samefont` consistently to whatever `font` is or to use the anchors in all instances of the redefinition of these variables.
+If you use another yaml in which `font` has a different value, the `samefont` variable will still fall back to `foo`, rather than whatever `font` is defined as in your theme. The simplest workaround for this would be to use the `{{ ... }}` templating syntax to set `samefont` consistently to whatever `font` is or to use the anchors in all instances of the redefinition of these variables.
