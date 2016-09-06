@@ -19,7 +19,7 @@ The filter operator `|` has extremely high precedence (like a bitwise or), so ta
 
 ### YAML Anchoring
 
-The yaml config anchoring method of configuration is on a per-theme basis. That is, if your `defaults.yaml` has an anchor, it does not alter to reflect a change in the anchored variable in a `variable_sets` theme yaml. An exampleof anchors is as follows:
+The yaml config anchoring method of configuration is on a per-theme basis. That is, if your `defaults.yaml` has an anchor, it does not alter to reflect a change in the anchored variable in a `variable_sets` theme yaml. An example of anchors is as follows:
 
 ```yaml
 font:  &font "foo"
