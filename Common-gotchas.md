@@ -9,3 +9,12 @@
   ```
 
 - The filter operator `|` has extremely high precedence (like a bitwise or), so take that into account when designing expressions. For example, `{{ (a|float) / 2 + (b|float) / 2 | int }}` won't do as you expect. You can write this as `{{ ((a|float) / 2 + (b|float) / 2) | int }}`, but it's better to let operator precedence do its job and write `{{ (a|float / 2 + b|float / 2)|int }}`. I like to leave out the spaces between filter operands to remind myself of its high precedence.
+
+- The yaml config anchoring method of configuration is on a per-theme basis. That is, if your `defaults.yaml` has an anchor, it does not alter to reflect a change in the anchored variable in a `variable_sets` theme yaml. An exampleof anchors is as follows:
+
+```yaml
+font:  &font "foo"
+samefont:  *font
+```
+
+If you use another yaml in which `font` has a different value, the `samefont` variable will still fall back to `foo`, rather than whatever `font` is defined as in your theme. The simplest workaround for this would be to use the "{{ }}" templating syntax to set `samefont` consistently to whatever `font` is or to use the anchors in all instances of the redefinition of these variables.
