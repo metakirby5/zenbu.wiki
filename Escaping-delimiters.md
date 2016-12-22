@@ -1,4 +1,4 @@
-One of the major changes from whizkers is the absence of the ability to change delimiters. While this may seem limiting (no pun intended) at first, there are plenty of ways to remedy any escaping issues, some more elegant than others. While the official documentation has [some good notes on escaping](http://jinja.pocoo.org/docs/dev/templates/#escaping), in some situations there are even better ways of escaping.
+One of the major changes from whizkers is the absence of the ability to change delimiters. This is due to the switch from mustache to jinja2, where delimiter changing isn't defined in the template syntax spec. While this may seem limiting (no pun intended) at first, there are plenty of ways to remedy any escaping issues, some more elegant than others. While the official documentation has [some good notes on escaping](http://jinja.pocoo.org/docs/dev/templates/#escaping), in some situations there are even better ways of escaping.
 
 For large blocks of static text, your best bet is the `{% raw %} ... {% endraw %}` block. This will allow you to write an entire section without worrying about delimiters.
 
